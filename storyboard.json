@@ -63,7 +63,7 @@
       "id": "corner",
       "name": "阅读角",
       "description": "沿地垫移至沙发左扶手旁，儿童眼高。取景保留左扶手与绘本筐，台灯在远端右扶手旁，允许在画外，左侧不增设灯具，地上有布筐、两三本无字绘本和蓝积木，留出男孩跪坐和放熊的空地；另一侧通过同一块地垫看见茶几桌腿。固定场景，无人物、动物和汽车。",
-      "libtvNodeName": "again2-corner",
+      "libtvNodeName": "R07-corner-v1",
       "assetPath": "./locations/corner.png"
     },
     {

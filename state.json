@@ -3,7 +3,7 @@
   "project_uuid": "29d61a09279c4fbbb8e1f05e0e094dff",
   "project_name": "再说一遍 · 横屏制作",
   "date": "2026-12-13",
-  "next": "generate and review R07 (reading corner)",
+  "next": "generate and review R09 (hand arch)",
   "last_completed_task": "20261213121803388583773",
   "pending_generations": [],
   "assets": [
@@ -69,10 +69,16 @@
       "node_id": "i-jI8t5UHCED",
       "file": "locations/props.png",
       "status": "approved"
+    },
+    {
+      "id": "R07",
+      "node_name": "R07-corner-v1",
+      "node_id": "i-5UrO7IjRnb",
+      "file": "locations/corner.png",
+      "status": "approved"
     }
   ],
   "not_started": [
-    "R07",
     "R09",
     "K01",
     "K02",
