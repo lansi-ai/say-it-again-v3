@@ -1,0 +1,76 @@
+{
+  "title": "再说一遍",
+  "project_uuid": "29d61a09279c4fbbb8e1f05e0e094dff",
+  "project_name": "再说一遍 · 横屏制作",
+  "date": "2026-12-13",
+  "next": "generate and review R06 (dining area)",
+  "last_completed_task": "20261213121803388583773",
+  "pending_generations": [],
+  "assets": [
+    {
+      "id": "D",
+      "node_name": "D-elevator",
+      "node_id": "i-LbZQOqBObW",
+      "file": "sources/D-elevator.png",
+      "status": "pose_only"
+    },
+    {
+      "id": "R01",
+      "node_name": "again2-dad",
+      "node_id": "i-nNJ4qOtqp9",
+      "file": "characters/dad.png",
+      "status": "approved"
+    },
+    {
+      "id": "R02",
+      "node_name": "again2-boy",
+      "node_id": "i-IBWHBrMscv",
+      "file": "characters/boy.png",
+      "status": "approved"
+    },
+    {
+      "id": "R03",
+      "node_name": "again2-bear",
+      "node_id": "i-V2iG7sva7O",
+      "file": "characters/bear.png",
+      "status": "approved"
+    },
+    {
+      "id": "R04",
+      "node_name": "R04-living-room-v3",
+      "node_id": "i-aAeX5ZCEJF",
+      "file": "locations/home.png",
+      "status": "approved"
+    },
+    {
+      "id": "R05",
+      "node_name": "R05-entry-v1",
+      "node_id": "i-fOv6oaMeZL",
+      "file": "locations/entry.png",
+      "status": "approved"
+    },
+    {
+      "id": "D2",
+      "node_name": "D2-hug-v2",
+      "node_id": "i-wgUrRV2ull",
+      "file": "qa-sheets/D2-hug-v2.png",
+      "status": "approved"
+    }
+  ],
+  "not_started": [
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "K01",
+    "K02",
+    "K03",
+    "K05",
+    "voice",
+    "score",
+    "video",
+    "assembly"
+  ],
+  "K04": "derive from pack-03 tail",
+  "endcard": "endcard-16x9.mp4"
+}

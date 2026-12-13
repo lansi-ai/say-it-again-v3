@@ -1,0 +1,18 @@
+{
+  "passed": [
+    "入户门关闭后无第二开口",
+    "台灯置于独立边几上，灯座清晰",
+    "两条右桌腿在裸木地板上",
+    "左侧前景留出阅读区空地"
+  ],
+  "image": "qa-sheets/R04-living-room-v2.png",
+  "status": "awaiting_user_review",
+  "library_file_id": "libfile_50a7fd0c81088191b2a1ffa4373fb8e1",
+  "approved": false,
+  "task": "20261213120603576313773",
+  "count": 1,
+  "candidate": "i-hgl3mc3PHg",
+  "project": "29d61a09279c4fbbb8e1f05e0e094dff",
+  "ref": "i-LfTZT57xNF",
+  "continuity": "V2中门右鞋柜上保留绿植，前版拖鞋和钥匙碟不在画面。地板为连续木地板。后续若采用V2须保持以上细节并对齐开门画面。"
+}

@@ -1,0 +1,880 @@
+{
+  "projectSlug": "say-it-again-v3",
+  "title": "再说一遍",
+  "genre": "short-drama",
+  "language": "zh",
+  "aspectRatio": "16:9",
+  "fps": 25,
+  "targetDurationSec": 84,
+  "audioDriveMode": "visual-first",
+  "models": {
+    "image": "lib-image-2.6-pro",
+    "video": "magi-2",
+    "tts": "seed-audio-1.5",
+    "music": "mureka-v8"
+  },
+  "visualStyle": "D 版半写实三维家庭动画，16:9 横屏，人物造型以定妆图为准，柔和立体光影，自然棉布和毛绒材质。无文字、无水印。中国普通城市住宅，左前暖光，入户门只在开场两镜打开，转餐桌后关闭。定妆表仅取角色外形，实景不可呈现多视图或复制角色。小熊始终是布偶。人物不换手、不镜像。仅指定说话人动嘴，画外音不对口型。按标注时间切镜，无旁白、无内置配乐。",
+  "characters": [
+    {
+      "id": "dad",
+      "name": "爸爸",
+      "description": "三十四岁中国父亲，短黑发，眼角有浅浅笑纹。卷袖灰蓝衬衫、炭灰长裤、深色袜子。仅进门时背黑色单肩包。",
+      "libtvNodeName": "again2-dad",
+      "assetPath": "./characters/dad.png"
+    },
+    {
+      "id": "boy",
+      "name": "男孩",
+      "description": "四岁中国男孩，圆脸，黑短发，头顶翘一绺。麦黄色棉卫衣、藏青长裤、白袜子。手指短圆，动起来总比说话快半拍。",
+      "libtvNodeName": "again2-boy",
+      "assetPath": "./characters/boy.png"
+    },
+    {
+      "id": "bear",
+      "name": "小熊",
+      "description": "坐高约20厘米的旧蜂蜜棕布熊，自身右耳正面两处白色交叉针脚，棕色绣鼻，不能眨眼或自行活动。",
+      "libtvNodeName": "again2-bear",
+      "assetPath": "./characters/bear.png"
+    }
+  ],
+  "locations": [
+    {
+      "id": "home",
+      "name": "客厅全景",
+      "description": "同一套中国城市住宅，无人。相机在客厅内，以幼儿眼高朝玄关取景。画左为橄榄绿沙发、暖灯和儿童蜡笔画，左扶手外侧是阅读角。中景浅木圆角茶几，米色地垫铺到茶几右腿前，右沿下方露木地板。后方深青色入户门关闭，门右浅木鞋柜。前景留出两辆玩具车通行的空间。 仅一处入户开口，关门后从沙发到门框必须是完整实体墙，不能看到电梯。地垫右边缘停在右桌腿处，桌面右端悬在木地板上方。",
+      "libtvNodeName": "R04-home-approved",
+      "assetPath": "./locations/home.png"
+    },
+    {
+      "id": "entry",
+      "name": "玄关",
+      "description": "无人，从客厅朝玄关。沿用全景门的位置，深青防盗门已打开，门扇在画面右侧。门框内只看见封闭式公共楼道，数米外是不锈钢双扇电梯门、中缝、旁边的呼梯按钮、浅灰米色瓷砖墙和中性白筒灯。门内鞋柜和绿植在右，左侧有暖光。控制景深，让电梯可辨但不抢眼。",
+      "libtvNodeName": "again2-entry",
+      "assetPath": "./locations/entry.png"
+    },
+    {
+      "id": "table",
+      "name": "用餐区",
+      "description": "从客厅向同一住宅进门左侧的餐区取景。无人。浅木餐桌，孩子位置在画左、爸爸位置在画右，孩子身旁有放布熊的椅子。瓷碗和小勺成组，背后虚化同款橄榄绿沙发。门如入画必须关上。",
+      "libtvNodeName": "again2-table",
+      "assetPath": "./locations/table.png"
+    },
+    {
+      "id": "corner",
+      "name": "阅读角",
+      "description": "沿地垫移至沙发左扶手旁，儿童眼高。画面一侧保留扶手和暖灯，地上有布筐、两三本无字绘本和蓝积木，留出男孩跪坐和放熊的空地；另一侧通过同一块地垫看见茶几桌腿。固定场景，无人物、动物和汽车。",
+      "libtvNodeName": "again2-corner",
+      "assetPath": "./locations/corner.png"
+    },
+    {
+      "id": "props",
+      "name": "桌边道具",
+      "description": "米白背景，等比例横排静物。两辆外形相同的圆角小汽车各一辆，一红一黄，高约 3 厘米，黑轮、无字。另放蓝积木、浅蓝直筒塑料杯、灰色棉抹布及软布收纳筐。轮轴完整，材质有轻微日常磨损。",
+      "libtvNodeName": "again2-props",
+      "assetPath": "./locations/props.png"
+    },
+    {
+      "id": "arch",
+      "name": "手搭山洞",
+      "description": "贴地侧拍。爸爸从画右伸出右手，灰蓝袖口卷至肘下，掌心朝下，拇指与其余四指在车道前后两侧支地，手掌下净高约 5 厘米。3 厘米高的红车车头朝右，停在洞左。爸爸左手和黄车在后景，离开红车路线。",
+      "libtvNodeName": "again2-arch",
+      "assetPath": "./locations/arch.png"
+    }
+  ],
+  "audio": {
+    "padBeforeSec": 0.12,
+    "padAfterSec": 0.2,
+    "bgmPath": null,
+    "bgmVolume": 0.14,
+    "duckBgm": true,
+    "voices": {
+      "dad": {
+        "libtvNodeName": "say-again-dad-voice",
+        "expression": "自然"
+      },
+      "boy": {
+        "libtvNodeName": "say-again-boy-voice",
+        "expression": "自然"
+      }
+    }
+  },
+  "subtitles": {
+    "enabled": true,
+    "mode": "dialogue",
+    "fontName": "Microsoft YaHei",
+    "fontSize": 48,
+    "maxCharsPerLine": 12,
+    "marginV": 76
+  },
+  "endingEffect": {
+    "type": "none"
+  },
+  "packs": [
+    {
+      "id": "pack-01",
+      "title": "回家",
+      "useCharacters": [
+        "dad",
+        "boy",
+        "bear"
+      ],
+      "useLocations": [
+        "home",
+        "entry",
+        "table",
+        "props"
+      ],
+      "continuityFromPrevTail": false,
+      "imagePrompt": "D 版半写实三维家庭动画，16:9 横屏，人物造型以定妆图为准，柔和立体光影，自然棉布和毛绒材质。无文字、无水印。单幅电影画面，按所附参考图锁定造型、家具与物件，未出场人物不入镜。开门的瞬间，儿童眼高中景。男孩抱着熊从左向右扑去，尚未接触爸爸。爸爸已在门槛内，右侧屈膝迎接，黑包还挂在左肩。人物间留半步空隙。左后方沙发和暖灯，右后方鞋柜，深青门外是浅灰封闭楼道和双扇电梯。样图是拥抱后的姿势，只取角色与环境。开场不能直接抱住，包带不能提前滑下。",
+      "videoPrompt": "",
+      "clipPath": "./clips/pack-01.mp4",
+      "packAudioPath": "./vo/pack-01-vo.wav",
+      "packDurationSec": 14,
+      "videoDurationSec": 14,
+      "keepOriginalAudio": false,
+      "timecodedBeats": [
+        "0.0-2.0s（回家）：画左橄榄绿沙发和暖灯、画右浅木鞋柜，深青门打开后只见浅灰瓷砖的封闭电梯厅，双扇不锈钢电梯、有中缝和呼梯按钮、中性白筒灯，无窗户、无室外景色。参考图依次为开场画面、爸爸、男孩、旧布熊、客厅全景、玄关、用餐区、桌边道具。人物只取造型，场景只取布局；道具以镜中状态为准。开场跟拍。儿童眼高横向跟拍，左暖灯右鞋柜，门外只有封闭电梯厅。门一开，画左男孩右脚蹬地，把怀里的熊先送向画右爸爸，自己扑上去。爸爸半蹲，包仍挂左肩。切在前臂碰到熊的一刻。男孩说「爸爸！接住！」锁舌声起，袜底蹭地。",
+        "2.0-5.0s（回家）：接触点切近。手臂触熊切双人近景，父子脸在上半部，留出小熊的位置。接住同一只熊，爸爸把孩子和熊一起搂紧，脸蹭孩子头顶。男孩在左，熊夹在胸前。黑包滑到左肘，不换肩。爸爸说「哎哟，接住俩！」包带轻响，笑声收住。",
+        "5.0-8.0s（回家）：晚餐跳切。入户门关闭。双人侧拍，爸爸用右手按碗。改到餐桌，男孩右手敲碗两下。爸爸说话时手指轻按碗沿。时间已过。包已放玄关，熊坐在孩子左边的椅子上。爸爸说「好好吃饭。」碗响一脆一闷。第二声随手落下停止。",
+        "8.0-11.0s（回家）：手势匹配跳切。茶几右沿下方露木地板，左侧地垫留给玩具。饭后俯拍，爸爸右手刚放回最后一块积木，男孩双手把布筐翻倒。熊靠沙发左脚。黄车落在阅读角的蓝积木旁。茶几右端已有半杯水。无对白。积木落地，响声延续到近景。",
+        "11.0-14.0s（回家）：落地声接近景。桌面横贯画面，红车前轮一触桌即切。近景。男孩右手找到红车，朝熊一举，顺势把车落在茶几左端朝右。爸爸坐到沙发右侧。车头朝右，离浅蓝杯尚有一段，黄车原地。男孩说「找着啦！」车轮碰木面。"
+      ],
+      "shots": [
+        {
+          "id": "shot-01",
+          "act": "回家",
+          "shotType": "dialogue",
+          "speaker": "boy",
+          "narration": "爸爸！接住！",
+          "subtitleLines": [
+            "爸爸！接住！"
+          ],
+          "emotionCue": "一口气，笑着喊",
+          "sfxCue": "锁舌声起，袜底蹭地。",
+          "targetDurationSec": 2,
+          "audioPath": "./vo/shot-01.wav",
+          "editIn": "开场跟拍",
+          "picture": "儿童眼高横向跟拍，左暖灯右鞋柜，门外只有封闭电梯厅。门一开，画左男孩右脚蹬地，把怀里的熊先送向画右爸爸，自己扑上去。",
+          "continuity": "爸爸半蹲，包仍挂左肩。切在前臂碰到熊的一刻。",
+          "visualBeat": "画左橄榄绿沙发和暖灯、画右浅木鞋柜，深青门打开后只见浅灰瓷砖的封闭电梯厅，双扇不锈钢电梯、有中缝和呼梯按钮、中性白筒灯，无窗户、无室外景色。参考图依次为开场画面、爸爸、男孩、旧布熊、客厅全景、玄关、用餐区、桌边道具。人物只取造型，场景只取布局；道具以镜中状态为准。开场跟拍。儿童眼高横向跟拍，左暖灯右鞋柜，门外只有封闭电梯厅。门一开，画左男孩右脚蹬地，把怀里的熊先送向画右爸爸，自己扑上去。爸爸半蹲，包仍挂左肩。切在前臂碰到熊的一刻。男孩说「爸爸！接住！」锁舌声起，袜底蹭地。",
+          "slotDurationSec": 2,
+          "inPackStartSec": 0,
+          "inPackEndSec": 2,
+          "frameIn": 0,
+          "frameOutExclusive": 50
+        },
+        {
+          "id": "shot-02",
+          "act": "回家",
+          "shotType": "dialogue",
+          "speaker": "dad",
+          "narration": "哎哟，接住俩！",
+          "subtitleLines": [
+            "哎哟，接住俩！"
+          ],
+          "emotionCue": "有点喘，真的高兴",
+          "sfxCue": "包带轻响，笑声收住。",
+          "targetDurationSec": 3,
+          "audioPath": "./vo/shot-02.wav",
+          "editIn": "接触点切近",
+          "picture": "手臂触熊切双人近景，父子脸在上半部，留出小熊的位置。接住同一只熊，爸爸把孩子和熊一起搂紧，脸蹭孩子头顶。",
+          "continuity": "男孩在左，熊夹在胸前。黑包滑到左肘，不换肩。",
+          "visualBeat": "接触点切近。手臂触熊切双人近景，父子脸在上半部，留出小熊的位置。接住同一只熊，爸爸把孩子和熊一起搂紧，脸蹭孩子头顶。男孩在左，熊夹在胸前。黑包滑到左肘，不换肩。爸爸说「哎哟，接住俩！」包带轻响，笑声收住。",
+          "slotDurationSec": 3,
+          "inPackStartSec": 2,
+          "inPackEndSec": 5,
+          "frameIn": 50,
+          "frameOutExclusive": 125
+        },
+        {
+          "id": "shot-03",
+          "act": "回家",
+          "shotType": "dialogue",
+          "speaker": "dad",
+          "narration": "好好吃饭。",
+          "subtitleLines": [
+            "好好吃饭。"
+          ],
+          "emotionCue": "低声提醒",
+          "sfxCue": "碗响一脆一闷。第二声随手落下停止。",
+          "targetDurationSec": 3,
+          "audioPath": "./vo/shot-03.wav",
+          "editIn": "晚餐跳切",
+          "picture": "入户门关闭。双人侧拍，爸爸用右手按碗。改到餐桌，男孩右手敲碗两下。爸爸说话时手指轻按碗沿。",
+          "continuity": "时间已过。包已放玄关，熊坐在孩子左边的椅子上。",
+          "visualBeat": "晚餐跳切。入户门关闭。双人侧拍，爸爸用右手按碗。改到餐桌，男孩右手敲碗两下。爸爸说话时手指轻按碗沿。时间已过。包已放玄关，熊坐在孩子左边的椅子上。爸爸说「好好吃饭。」碗响一脆一闷。第二声随手落下停止。",
+          "slotDurationSec": 3,
+          "inPackStartSec": 5,
+          "inPackEndSec": 8,
+          "frameIn": 125,
+          "frameOutExclusive": 200
+        },
+        {
+          "id": "shot-04",
+          "act": "回家",
+          "shotType": "silent",
+          "speaker": null,
+          "narration": null,
+          "subtitleLines": [],
+          "emotionCue": "爸爸闭一下眼",
+          "sfxCue": "积木落地，响声延续到近景。",
+          "targetDurationSec": 3,
+          "audioPath": null,
+          "editIn": "手势匹配跳切",
+          "picture": "茶几右沿下方露木地板，左侧地垫留给玩具。饭后俯拍，爸爸右手刚放回最后一块积木，男孩双手把布筐翻倒。",
+          "continuity": "熊靠沙发左脚。黄车落在阅读角的蓝积木旁。茶几右端已有半杯水。",
+          "visualBeat": "手势匹配跳切。茶几右沿下方露木地板，左侧地垫留给玩具。饭后俯拍，爸爸右手刚放回最后一块积木，男孩双手把布筐翻倒。熊靠沙发左脚。黄车落在阅读角的蓝积木旁。茶几右端已有半杯水。无对白。积木落地，响声延续到近景。",
+          "slotDurationSec": 3,
+          "inPackStartSec": 8,
+          "inPackEndSec": 11,
+          "frameIn": 200,
+          "frameOutExclusive": 275
+        },
+        {
+          "id": "shot-05",
+          "act": "回家",
+          "shotType": "dialogue",
+          "speaker": "boy",
+          "narration": "找着啦！",
+          "subtitleLines": [
+            "找着啦！"
+          ],
+          "emotionCue": "像找到宝贝",
+          "sfxCue": "车轮碰木面。",
+          "targetDurationSec": 3,
+          "audioPath": "./vo/shot-05.wav",
+          "editIn": "落地声接近景",
+          "picture": "桌面横贯画面，红车前轮一触桌即切。近景。男孩右手找到红车，朝熊一举，顺势把车落在茶几左端朝右。",
+          "continuity": "爸爸坐到沙发右侧。车头朝右，离浅蓝杯尚有一段，黄车原地。",
+          "visualBeat": "落地声接近景。桌面横贯画面，红车前轮一触桌即切。近景。男孩右手找到红车，朝熊一举，顺势把车落在茶几左端朝右。爸爸坐到沙发右侧。车头朝右，离浅蓝杯尚有一段，黄车原地。男孩说「找着啦！」车轮碰木面。",
+          "slotDurationSec": 3,
+          "inPackStartSec": 11,
+          "inPackEndSec": 14,
+          "frameIn": 275,
+          "frameOutExclusive": 350
+        }
+      ],
+      "transitionToNext": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "pack-02",
+      "title": "水杯倒了",
+      "useCharacters": [
+        "dad",
+        "boy",
+        "bear"
+      ],
+      "useLocations": [
+        "home",
+        "corner",
+        "props"
+      ],
+      "continuityFromPrevTail": false,
+      "imagePrompt": "D 版半写实三维家庭动画，16:9 横屏，人物造型以定妆图为准，柔和立体光影，自然棉布和毛绒材质。无文字、无水印。单幅电影画面，按所附参考图锁定造型、家具与物件，未出场人物不入镜。越过画右爸爸的肩膀看向画左男孩。男孩右手按红车，前轮刚碰到茶几左端，车头向右。沿桌面向右留出路程，浅蓝杯装半杯水，在右端近沿直立。熊靠沙发左脚，黄车在蓝积木旁。与 05 末帧核对轮子、手指和杯距。杯未倒、桌未湿、门已关、包不在爸爸身上。",
+      "videoPrompt": "",
+      "clipPath": "./clips/pack-02.mp4",
+      "packAudioPath": "./vo/pack-02-vo.wav",
+      "packDurationSec": 16,
+      "videoDurationSec": 16,
+      "keepOriginalAudio": false,
+      "timecodedBeats": [
+        "0.0-3.0s（水杯倒了）：参考图依次为开场画面、爸爸、男孩、旧布熊、客厅全景、阅读角、桌边道具。人物只取造型，场景只取布局；道具以镜中状态为准。车轮落桌匹配切。右侧爸爸肩膀只占一小角，留出男孩和杯子之间的距离。从同侧右后方越过爸爸肩膀。男孩点头，右手把红车从桌左端拿回地垫，开始绕桌腿。保持父右子左，不翻转车头；杯在桌右端近沿，熊在沙发左脚。爸爸说「小汽车，在地上开。」男孩照做，桌面滚动声变闷。",
+        "3.0-7.4s（水杯倒了）：顺着车轮切低机位。保持桌腿在画面左侧，车辆向右，杯倒后仍留桌面。侧面跟拍。孩子把车沿桌腿托上去，手推红车向右撞到杯底。半杯水向桌右沿流。杯向右倒，横留桌面。车停在杯左，男孩右手压住车。水落在地垫外的木地板。无对白。引擎声断在塑料杯碰桌一刻。",
+        "7.4-9.8s（水杯倒了）：碰撞声切仰角。右上到左下的指尖斜线留给第11镜复现。从孩子肩后仰拍。爸爸从画右猛地起身，右手食指从右上指向左下的桌面。只说第一句。爸爸左手空，指桌不碰孩子。杯仍横倒，男孩的手不动。爸爸说「我跟你说多少遍了！」急促，音量陡升，背景声压低。",
+        "9.8-12.4s（水杯倒了）：反打，父亲画外音。男孩脸偏左，眼里含泪，无成行泪痕。切孩子脸。爸爸在画外说第二句，孩子肩膀缩一下，嘴唇动了一下却没出声。右手食指虚在前景右侧。男孩目光向右上，右手仍握红车。爸爸画外音说「你怎么就记不住呢！」同一爸爸、同一口气。孩子不对口型。",
+        "12.4-16.0s（水杯倒了）：视线落向玩具，切中景。镜头不追，给画左留出退场通道。孩子右手抓车，左手捞起熊，把熊压在怀里，退到左边沙发扶手后。爸爸收手。熊右耳被压折。孩子向左出画即可，省去走完全程。倒杯留在桌上。无对白。桌边滴水，脚步远去。"
+      ],
+      "shots": [
+        {
+          "id": "shot-06",
+          "act": "水杯倒了",
+          "shotType": "dialogue",
+          "speaker": "dad",
+          "narration": "小汽车，在地上开。",
+          "subtitleLines": [
+            "小汽车，在地上开。"
+          ],
+          "emotionCue": "已经提醒过，略急",
+          "sfxCue": "男孩照做，桌面滚动声变闷。",
+          "targetDurationSec": 3,
+          "audioPath": "./vo/shot-06.wav",
+          "editIn": "车轮落桌匹配切",
+          "picture": "右侧爸爸肩膀只占一小角，留出男孩和杯子之间的距离。从同侧右后方越过爸爸肩膀。男孩点头，右手把红车从桌左端拿回地垫，开始绕桌腿。",
+          "continuity": "保持父右子左，不翻转车头；杯在桌右端近沿，熊在沙发左脚。",
+          "visualBeat": "参考图依次为开场画面、爸爸、男孩、旧布熊、客厅全景、阅读角、桌边道具。人物只取造型，场景只取布局；道具以镜中状态为准。车轮落桌匹配切。右侧爸爸肩膀只占一小角，留出男孩和杯子之间的距离。从同侧右后方越过爸爸肩膀。男孩点头，右手把红车从桌左端拿回地垫，开始绕桌腿。保持父右子左，不翻转车头；杯在桌右端近沿，熊在沙发左脚。爸爸说「小汽车，在地上开。」男孩照做，桌面滚动声变闷。",
+          "slotDurationSec": 3,
+          "inPackStartSec": 0,
+          "inPackEndSec": 3,
+          "frameIn": 350,
+          "frameOutExclusive": 425
+        },
+        {
+          "id": "shot-07",
+          "act": "水杯倒了",
+          "shotType": "silent",
+          "speaker": null,
+          "narration": null,
+          "subtitleLines": [],
+          "emotionCue": "孩子只盯着车轮",
+          "sfxCue": "引擎声断在塑料杯碰桌一刻。",
+          "targetDurationSec": 4.4,
+          "audioPath": null,
+          "editIn": "顺着车轮切低机位",
+          "picture": "保持桌腿在画面左侧，车辆向右，杯倒后仍留桌面。侧面跟拍。孩子把车沿桌腿托上去，手推红车向右撞到杯底。半杯水向桌右沿流。",
+          "continuity": "杯向右倒，横留桌面。车停在杯左，男孩右手压住车。水落在地垫外的木地板。",
+          "visualBeat": "顺着车轮切低机位。保持桌腿在画面左侧，车辆向右，杯倒后仍留桌面。侧面跟拍。孩子把车沿桌腿托上去，手推红车向右撞到杯底。半杯水向桌右沿流。杯向右倒，横留桌面。车停在杯左，男孩右手压住车。水落在地垫外的木地板。无对白。引擎声断在塑料杯碰桌一刻。",
+          "slotDurationSec": 4.4,
+          "inPackStartSec": 3,
+          "inPackEndSec": 7.4,
+          "frameIn": 425,
+          "frameOutExclusive": 535
+        },
+        {
+          "id": "shot-08A",
+          "act": "水杯倒了",
+          "shotType": "dialogue",
+          "speaker": "dad",
+          "narration": "我跟你说多少遍了！",
+          "subtitleLines": [
+            "我跟你说多少遍了！"
+          ],
+          "emotionCue": "急促，音量陡升，背景声压低。",
+          "sfxCue": "急促，音量陡升，背景声压低。",
+          "targetDurationSec": 2.4,
+          "audioPath": "./vo/shot-08A.wav",
+          "editIn": "碰撞声切仰角",
+          "picture": "右上到左下的指尖斜线留给第11镜复现。从孩子肩后仰拍。爸爸从画右猛地起身，右手食指从右上指向左下的桌面。只说第一句。",
+          "continuity": "爸爸左手空，指桌不碰孩子。杯仍横倒，男孩的手不动。",
+          "visualBeat": "碰撞声切仰角。右上到左下的指尖斜线留给第11镜复现。从孩子肩后仰拍。爸爸从画右猛地起身，右手食指从右上指向左下的桌面。只说第一句。爸爸左手空，指桌不碰孩子。杯仍横倒，男孩的手不动。爸爸说「我跟你说多少遍了！」急促，音量陡升，背景声压低。",
+          "slotDurationSec": 2.4,
+          "inPackStartSec": 7.4,
+          "inPackEndSec": 9.8,
+          "frameIn": 535,
+          "frameOutExclusive": 595
+        },
+        {
+          "id": "shot-08B",
+          "act": "水杯倒了",
+          "shotType": "dialogue",
+          "speaker": "dad",
+          "narration": "你怎么就记不住呢！",
+          "subtitleLines": [
+            "你怎么就记不住呢！"
+          ],
+          "emotionCue": "同一爸爸、同一口气。孩子不对口型。",
+          "sfxCue": "同一爸爸、同一口气。孩子不对口型。",
+          "targetDurationSec": 2.6,
+          "audioPath": "./vo/shot-08B.wav",
+          "editIn": "反打，父亲画外音",
+          "picture": "男孩脸偏左，眼里含泪，无成行泪痕。切孩子脸。爸爸在画外说第二句，孩子肩膀缩一下，嘴唇动了一下却没出声。",
+          "continuity": "右手食指虚在前景右侧。男孩目光向右上，右手仍握红车。",
+          "visualBeat": "反打，父亲画外音。男孩脸偏左，眼里含泪，无成行泪痕。切孩子脸。爸爸在画外说第二句，孩子肩膀缩一下，嘴唇动了一下却没出声。右手食指虚在前景右侧。男孩目光向右上，右手仍握红车。爸爸画外音说「你怎么就记不住呢！」同一爸爸、同一口气。孩子不对口型。",
+          "slotDurationSec": 2.6,
+          "inPackStartSec": 9.8,
+          "inPackEndSec": 12.4,
+          "frameIn": 595,
+          "frameOutExclusive": 660
+        },
+        {
+          "id": "shot-09",
+          "act": "水杯倒了",
+          "shotType": "silent",
+          "speaker": null,
+          "narration": null,
+          "subtitleLines": [],
+          "emotionCue": "孩子没哭出声",
+          "sfxCue": "桌边滴水，脚步远去。",
+          "targetDurationSec": 3.6,
+          "audioPath": null,
+          "editIn": "视线落向玩具，切中景",
+          "picture": "镜头不追，给画左留出退场通道。孩子右手抓车，左手捞起熊，把熊压在怀里，退到左边沙发扶手后。爸爸收手。",
+          "continuity": "熊右耳被压折。孩子向左出画即可，省去走完全程。倒杯留在桌上。",
+          "visualBeat": "视线落向玩具，切中景。镜头不追，给画左留出退场通道。孩子右手抓车，左手捞起熊，把熊压在怀里，退到左边沙发扶手后。爸爸收手。熊右耳被压折。孩子向左出画即可，省去走完全程。倒杯留在桌上。无对白。桌边滴水，脚步远去。",
+          "slotDurationSec": 3.6,
+          "inPackStartSec": 12.4,
+          "inPackEndSec": 16,
+          "frameIn": 660,
+          "frameOutExclusive": 750
+        }
+      ],
+      "transitionToNext": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "pack-03",
+      "title": "耳熟的声音",
+      "useCharacters": [
+        "dad",
+        "boy",
+        "bear"
+      ],
+      "useLocations": [
+        "home",
+        "corner",
+        "props"
+      ],
+      "continuityFromPrevTail": false,
+      "imagePrompt": "D 版半写实三维家庭动画，16:9 横屏，人物造型以定妆图为准，柔和立体光影，自然棉布和毛绒材质。无文字、无水印。单幅电影画面，按所附参考图锁定造型、家具与物件，未出场人物不入镜。父亲单人中近景。爸爸在画右蹲下，低头，右手握灰布正在擦湿桌沿。空杯已经扶正并挪到桌右后方。左侧虚焦保留沙发扶手和暖灯，声音将从那边传来，暂不露出男孩与小熊。此时爸爸还没抬眼，先让观众听到孩子模仿，下一镜再揭示声源。",
+      "videoPrompt": "",
+      "clipPath": "./clips/pack-03.mp4",
+      "packAudioPath": "./vo/pack-03-vo.wav",
+      "packDurationSec": 12,
+      "videoDurationSec": 12,
+      "keepOriginalAudio": false,
+      "timecodedBeats": [
+        "0.0-3.0s（耳熟的声音）：参考图依次为开场画面、爸爸、男孩、旧布熊、客厅全景、阅读角、桌边道具。人物只取造型，场景只取布局；道具以镜中状态为准。省时硬切，先闻其声。只露爸爸，画左留空给声音，爸爸先停手再抬眼。片刻后，爸爸蹲在画右用右手灰布擦桌边，男孩的声音从左边传来。手先停，眼神跟着转向左。杯已扶正移至桌右后方，空杯。地面已擦过。男孩已在阅读角摆好熊和车。男孩画外音说「我跟你说多少遍了！」男孩画外模仿。爸爸闭嘴，湿布声骤停。",
+        "3.0-6.0s（耳熟的声音）：切回声源，复刻08A。以熊代替孩子的肩线，保持08A的指尖角度。从小熊肩后仰拍。男孩在画右，右食指也从右上指向左下的车，句尾气势塌下来。新轴线仅限男孩和熊。熊坐左侧，右耳折着，红车在熊脚边，车头向右。男孩说「你怎么就记不住呢！」童声压粗，尾字泄气。",
+        "6.0-8.4s（耳熟的声音）：顺指尖切侧面。拍熊右耳的正面，让两处白色针脚露出来。从同侧拍男孩放下右手，眼睛盯住折着的耳朵。小熊始终静止。折痕在熊自己的右耳，白线露在外面，红车不动。无对白。衣袖轻响，留一拍安静。",
+        "8.4-12.0s（耳熟的声音）：跟着视线降机位。耳朵和孩子右拇指在画面中央，固定结尾。男孩屈膝跪坐到脚跟上，用右手扶平熊右耳，问完等它回答。镜尾至少留最后5帧稳定。手仍捏白线处，目光没离开熊，车在熊脚边。男孩说「你又忘啦？」回到正常童声，轻问。"
+      ],
+      "shots": [
+        {
+          "id": "shot-10",
+          "act": "耳熟的声音",
+          "shotType": "dialogue",
+          "speaker": "boy",
+          "narration": "我跟你说多少遍了！",
+          "subtitleLines": [
+            "我跟你说多少遍了！"
+          ],
+          "emotionCue": "男孩模仿爸爸停顿，声源在画外",
+          "sfxCue": "男孩画外模仿。爸爸闭嘴，湿布声骤停。",
+          "targetDurationSec": 3,
+          "audioPath": "./vo/shot-10.wav",
+          "editIn": "省时硬切，先闻其声",
+          "picture": "只露爸爸，画左留空给声音，爸爸先停手再抬眼。片刻后，爸爸蹲在画右用右手灰布擦桌边，男孩的声音从左边传来。手先停，眼神跟着转向左。",
+          "continuity": "杯已扶正移至桌右后方，空杯。地面已擦过。男孩已在阅读角摆好熊和车。",
+          "visualBeat": "参考图依次为开场画面、爸爸、男孩、旧布熊、客厅全景、阅读角、桌边道具。人物只取造型，场景只取布局；道具以镜中状态为准。省时硬切，先闻其声。只露爸爸，画左留空给声音，爸爸先停手再抬眼。片刻后，爸爸蹲在画右用右手灰布擦桌边，男孩的声音从左边传来。手先停，眼神跟着转向左。杯已扶正移至桌右后方，空杯。地面已擦过。男孩已在阅读角摆好熊和车。男孩画外音说「我跟你说多少遍了！」男孩画外模仿。爸爸闭嘴，湿布声骤停。",
+          "slotDurationSec": 3,
+          "inPackStartSec": 0,
+          "inPackEndSec": 3,
+          "frameIn": 750,
+          "frameOutExclusive": 825
+        },
+        {
+          "id": "shot-11",
+          "act": "耳熟的声音",
+          "shotType": "dialogue",
+          "speaker": "boy",
+          "narration": "你怎么就记不住呢！",
+          "subtitleLines": [
+            "你怎么就记不住呢！"
+          ],
+          "emotionCue": "刻意压粗嗓子，最后一个字泄了气",
+          "sfxCue": "童声压粗，尾字泄气。",
+          "targetDurationSec": 3,
+          "audioPath": "./vo/shot-11.wav",
+          "editIn": "切回声源，复刻08A",
+          "picture": "以熊代替孩子的肩线，保持08A的指尖角度。从小熊肩后仰拍。男孩在画右，右食指也从右上指向左下的车，句尾气势塌下来。",
+          "continuity": "新轴线仅限男孩和熊。熊坐左侧，右耳折着，红车在熊脚边，车头向右。",
+          "visualBeat": "切回声源，复刻08A。以熊代替孩子的肩线，保持08A的指尖角度。从小熊肩后仰拍。男孩在画右，右食指也从右上指向左下的车，句尾气势塌下来。新轴线仅限男孩和熊。熊坐左侧，右耳折着，红车在熊脚边，车头向右。男孩说「你怎么就记不住呢！」童声压粗，尾字泄气。",
+          "slotDurationSec": 3,
+          "inPackStartSec": 3,
+          "inPackEndSec": 6,
+          "frameIn": 825,
+          "frameOutExclusive": 900
+        },
+        {
+          "id": "shot-12",
+          "act": "耳熟的声音",
+          "shotType": "silent",
+          "speaker": null,
+          "narration": null,
+          "subtitleLines": [],
+          "emotionCue": "给观众三秒看清那只手",
+          "sfxCue": "衣袖轻响，留一拍安静。",
+          "targetDurationSec": 2.4,
+          "audioPath": null,
+          "editIn": "顺指尖切侧面",
+          "picture": "拍熊右耳的正面，让两处白色针脚露出来。从同侧拍男孩放下右手，眼睛盯住折着的耳朵。小熊始终静止。",
+          "continuity": "折痕在熊自己的右耳，白线露在外面，红车不动。",
+          "visualBeat": "顺指尖切侧面。拍熊右耳的正面，让两处白色针脚露出来。从同侧拍男孩放下右手，眼睛盯住折着的耳朵。小熊始终静止。折痕在熊自己的右耳，白线露在外面，红车不动。无对白。衣袖轻响，留一拍安静。",
+          "slotDurationSec": 2.4,
+          "inPackStartSec": 6,
+          "inPackEndSec": 8.4,
+          "frameIn": 900,
+          "frameOutExclusive": 960
+        },
+        {
+          "id": "shot-13",
+          "act": "耳熟的声音",
+          "shotType": "dialogue",
+          "speaker": "boy",
+          "narration": "你又忘啦？",
+          "subtitleLines": [
+            "你又忘啦？"
+          ],
+          "emotionCue": "回到自己的声音，轻轻地问",
+          "sfxCue": "回到正常童声，轻问。",
+          "targetDurationSec": 3.6,
+          "audioPath": "./vo/shot-13.wav",
+          "editIn": "跟着视线降机位",
+          "picture": "耳朵和孩子右拇指在画面中央，固定结尾。男孩屈膝跪坐到脚跟上，用右手扶平熊右耳，问完等它回答。",
+          "continuity": "镜尾至少留最后5帧稳定。手仍捏白线处，目光没离开熊，车在熊脚边。",
+          "visualBeat": "跟着视线降机位。耳朵和孩子右拇指在画面中央，固定结尾。男孩屈膝跪坐到脚跟上，用右手扶平熊右耳，问完等它回答。镜尾至少留最后5帧稳定。手仍捏白线处，目光没离开熊，车在熊脚边。男孩说「你又忘啦？」回到正常童声，轻问。",
+          "slotDurationSec": 3.6,
+          "inPackStartSec": 8.4,
+          "inPackEndSec": 12,
+          "frameIn": 960,
+          "frameOutExclusive": 1050
+        }
+      ],
+      "transitionToNext": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "pack-04",
+      "title": "我也是",
+      "useCharacters": [
+        "dad",
+        "boy",
+        "bear"
+      ],
+      "useLocations": [
+        "home",
+        "corner",
+        "props"
+      ],
+      "continuityFromPrevTail": true,
+      "imagePrompt": "",
+      "videoPrompt": "",
+      "clipPath": "./clips/pack-04.mp4",
+      "packAudioPath": "./vo/pack-04-vo.wav",
+      "packDurationSec": 16,
+      "videoDurationSec": 16,
+      "keepOriginalAudio": false,
+      "timecodedBeats": [
+        "0.0-3.0s（我也是）：参考图依次为开场画面、爸爸、男孩、旧布熊、客厅全景、阅读角、桌边道具。人物只取造型，场景只取布局；道具以镜中状态为准。续接上一段末姿，不切镜。保持13的构图，只动眼神和拇指。保持原景别和光向，男孩垂眼，右拇指轻捻白线针脚。说完静一下。沿用上一段末姿，不重新跪下或重复扶耳。熊不眨眼。男孩说「我也是。」三个字落下后才有第一声钢琴。",
+        "3.0-7.0s（我也是）：微动作切近。男孩在右，熊在左，保留孩子低头看的空间。男孩右手放开熊耳朵，用同一只手的手背蹭鼻子，眼神从车回到熊脸上。男孩眼眶湿，熊右耳已平，车还在原地。男孩说「我玩着玩着……就忘了。」吸鼻，前快后慢。",
+        "7.0-10.0s（我也是）：放手动作接侧面。重复02的蹭头动作，这次抱人的是孩子。跪坐姿势不变，男孩抱熊上腿，学爸爸进门的样子，拿脸蹭它的头。熊朝前坐在腿上，左臂环住熊腰，右手顺势托住熊爪。男孩说「没事，我再说一遍。」轻声哄熊，布料摩擦。",
+        "10.0-13.0s（我也是）：沿熊爪切手部。留下车头前方空地，红车只向右推一次。男孩左臂托熊前倾，右手握住熊爪搭在车顶，朝右推红车一小段。熊没有自己动。红车停在地垫上，黄车在蓝积木旁。男孩说「小汽车，在地上开。」轻轻说出爸爸的原话。",
+        "13.0-16.0s（我也是）：反应切，切回父亲。回到10的父亲机位，视线仍向左。爸爸在画右，看一眼自己握紧的右手，把灰布放在茶几右角，身体前倾起身。爸爸面朝左，杯直立在后，桌上已干。止于起身，不拍走完全程。无对白。压低钢琴，留一声呼气。"
+      ],
+      "shots": [
+        {
+          "id": "shot-14",
+          "act": "我也是",
+          "shotType": "dialogue",
+          "speaker": "boy",
+          "narration": "我也是。",
+          "subtitleLines": [
+            "我也是。"
+          ],
+          "emotionCue": "几乎说给自己听",
+          "sfxCue": "三个字落下后才有第一声钢琴。",
+          "targetDurationSec": 3,
+          "audioPath": "./vo/shot-14.wav",
+          "editIn": "续接上一段末姿，不切镜",
+          "picture": "保持13的构图，只动眼神和拇指。保持原景别和光向，男孩垂眼，右拇指轻捻白线针脚。说完静一下。",
+          "continuity": "沿用上一段末姿，不重新跪下或重复扶耳。熊不眨眼。",
+          "visualBeat": "参考图依次为开场画面、爸爸、男孩、旧布熊、客厅全景、阅读角、桌边道具。人物只取造型，场景只取布局；道具以镜中状态为准。续接上一段末姿，不切镜。保持13的构图，只动眼神和拇指。保持原景别和光向，男孩垂眼，右拇指轻捻白线针脚。说完静一下。沿用上一段末姿，不重新跪下或重复扶耳。熊不眨眼。男孩说「我也是。」三个字落下后才有第一声钢琴。",
+          "slotDurationSec": 3,
+          "inPackStartSec": 0,
+          "inPackEndSec": 3,
+          "frameIn": 1050,
+          "frameOutExclusive": 1125
+        },
+        {
+          "id": "shot-15",
+          "act": "我也是",
+          "shotType": "dialogue",
+          "speaker": "boy",
+          "narration": "我玩着玩着……就忘了。",
+          "subtitleLines": [
+            "我玩着玩着……就忘了。"
+          ],
+          "emotionCue": "前半句急，后半句小声",
+          "sfxCue": "吸鼻，前快后慢。",
+          "targetDurationSec": 4,
+          "audioPath": "./vo/shot-15.wav",
+          "editIn": "微动作切近",
+          "picture": "男孩在右，熊在左，保留孩子低头看的空间。男孩右手放开熊耳朵，用同一只手的手背蹭鼻子，眼神从车回到熊脸上。",
+          "continuity": "男孩眼眶湿，熊右耳已平，车还在原地。",
+          "visualBeat": "微动作切近。男孩在右，熊在左，保留孩子低头看的空间。男孩右手放开熊耳朵，用同一只手的手背蹭鼻子，眼神从车回到熊脸上。男孩眼眶湿，熊右耳已平，车还在原地。男孩说「我玩着玩着……就忘了。」吸鼻，前快后慢。",
+          "slotDurationSec": 4,
+          "inPackStartSec": 3,
+          "inPackEndSec": 7,
+          "frameIn": 1125,
+          "frameOutExclusive": 1225
+        },
+        {
+          "id": "shot-16",
+          "act": "我也是",
+          "shotType": "dialogue",
+          "speaker": "boy",
+          "narration": "没事，我再说一遍。",
+          "subtitleLines": [
+            "没事，我再说一遍。"
+          ],
+          "emotionCue": "放慢一点，哄小熊",
+          "sfxCue": "轻声哄熊，布料摩擦。",
+          "targetDurationSec": 3,
+          "audioPath": "./vo/shot-16.wav",
+          "editIn": "放手动作接侧面",
+          "picture": "重复02的蹭头动作，这次抱人的是孩子。跪坐姿势不变，男孩抱熊上腿，学爸爸进门的样子，拿脸蹭它的头。",
+          "continuity": "熊朝前坐在腿上，左臂环住熊腰，右手顺势托住熊爪。",
+          "visualBeat": "放手动作接侧面。重复02的蹭头动作，这次抱人的是孩子。跪坐姿势不变，男孩抱熊上腿，学爸爸进门的样子，拿脸蹭它的头。熊朝前坐在腿上，左臂环住熊腰，右手顺势托住熊爪。男孩说「没事，我再说一遍。」轻声哄熊，布料摩擦。",
+          "slotDurationSec": 3,
+          "inPackStartSec": 7,
+          "inPackEndSec": 10,
+          "frameIn": 1225,
+          "frameOutExclusive": 1300
+        },
+        {
+          "id": "shot-17",
+          "act": "我也是",
+          "shotType": "dialogue",
+          "speaker": "boy",
+          "narration": "小汽车，在地上开。",
+          "subtitleLines": [
+            "小汽车，在地上开。"
+          ],
+          "emotionCue": "说得很轻，一字一顿",
+          "sfxCue": "轻轻说出爸爸的原话。",
+          "targetDurationSec": 3,
+          "audioPath": "./vo/shot-17.wav",
+          "editIn": "沿熊爪切手部",
+          "picture": "留下车头前方空地，红车只向右推一次。男孩左臂托熊前倾，右手握住熊爪搭在车顶，朝右推红车一小段。",
+          "continuity": "熊没有自己动。红车停在地垫上，黄车在蓝积木旁。",
+          "visualBeat": "沿熊爪切手部。留下车头前方空地，红车只向右推一次。男孩左臂托熊前倾，右手握住熊爪搭在车顶，朝右推红车一小段。熊没有自己动。红车停在地垫上，黄车在蓝积木旁。男孩说「小汽车，在地上开。」轻轻说出爸爸的原话。",
+          "slotDurationSec": 3,
+          "inPackStartSec": 10,
+          "inPackEndSec": 13,
+          "frameIn": 1300,
+          "frameOutExclusive": 1375
+        },
+        {
+          "id": "shot-18",
+          "act": "我也是",
+          "shotType": "silent",
+          "speaker": null,
+          "narration": null,
+          "subtitleLines": [],
+          "emotionCue": "不放大眼泪",
+          "sfxCue": "压低钢琴，留一声呼气。",
+          "targetDurationSec": 3,
+          "audioPath": null,
+          "editIn": "反应切，切回父亲",
+          "picture": "回到10的父亲机位，视线仍向左。爸爸在画右，看一眼自己握紧的右手，把灰布放在茶几右角，身体前倾起身。",
+          "continuity": "爸爸面朝左，杯直立在后，桌上已干。止于起身，不拍走完全程。",
+          "visualBeat": "反应切，切回父亲。回到10的父亲机位，视线仍向左。爸爸在画右，看一眼自己握紧的右手，把灰布放在茶几右角，身体前倾起身。爸爸面朝左，杯直立在后，桌上已干。止于起身，不拍走完全程。无对白。压低钢琴，留一声呼气。",
+          "slotDurationSec": 3,
+          "inPackStartSec": 13,
+          "inPackEndSec": 16,
+          "frameIn": 1375,
+          "frameOutExclusive": 1450
+        }
+      ],
+      "transitionToNext": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "pack-05",
+      "title": "这儿有个山洞",
+      "useCharacters": [
+        "dad",
+        "boy",
+        "bear"
+      ],
+      "useLocations": [
+        "home",
+        "corner",
+        "props",
+        "arch"
+      ],
+      "continuityFromPrevTail": false,
+      "imagePrompt": "D 版半写实三维家庭动画，16:9 横屏，人物造型以定妆图为准，柔和立体光影，自然棉布和毛绒材质。无文字、无水印。单幅电影画面，按所附参考图锁定造型、家具与物件，未出场人物不入镜。平视双人中景。男孩在画左跪坐，左臂抱熊；爸爸在右边距他一步，已屈膝，双手空着。男孩刚要抬头，红车在腿前，黄车仍在蓝积木旁。远处茶几已干，右后方有空杯与灰布。道歉后才摊左手。黄车尚未交接，右手还没搭山洞，R09 仅供 22–24 镜。",
+      "videoPrompt": "",
+      "clipPath": "./clips/pack-05.mp4",
+      "packAudioPath": "./vo/pack-05-vo.wav",
+      "packDurationSec": 22,
+      "videoDurationSec": 22,
+      "keepOriginalAudio": false,
+      "timecodedBeats": [
+        "0.0-5.0s（这儿有个山洞）：参考图依次为开场画面、爸爸、男孩、旧布熊、客厅全景、阅读角、桌边道具、手搭山洞。人物只取造型，场景只取布局；道具以镜中状态为准。省略走近，切平视双人。平视，两张脸之间留一只手的空间，爸爸右手不要抬起。男孩在画左，爸爸已在右侧屈膝。他等孩子抬眼，道歉后才向上摊开左手。熊仍在孩子腿上，左臂抱着。红车停在地垫上。爸爸右手空，灰布留在桌上。爸爸说「宝贝，刚才爸爸不该吼你。对不起。」道歉缓慢，两句之间换气。",
+        "5.0-8.0s（这儿有个山洞）：沿目光切掌心。男孩右手从左伸来，爸爸左手在右接车。男孩右手从蓝积木旁捡起黄车，放进爸爸摊开的左掌里。爸爸轻轻接住。男孩左手稳住熊。黄车交到爸爸左手，红车不动。无对白。黄车轻碰掌心，不加对白。",
+        "8.0-11.4s（这儿有个山洞）：短跳切到一起玩车。用桌腿和地垫重建方向，红车在前、黄车在后。片刻后贴地侧拍。父子在地垫上。男孩右手推红车上桌沿，爸爸左手的黄车停住。熊已坐回沙发左脚。杯和布在右后方，不碰车。爸爸在右，左手始终按着黄车。无对白。轮声停，留半秒。",
+        "11.4-15.0s（这儿有个山洞）：动作切到爸爸右手。以右食指为焦点，连续拍完抬指、停顿、撑掌。爸爸右手食指又抬起，像08A。他停一下，松开手指，掌心朝下弓起，指尖撑到地垫上。右手在红车右前方。左手稳住黄车。红车仍在桌沿，没有第二次撞杯。爸爸说「小司机，这儿不通。」吸气后换成游戏口吻。钢琴收掉。",
+        "15.0-18.0s（这儿有个山洞）：沿手拱切贴地机位。低机位侧拍，手拱两端都在画内，车顶与掌心留空。地垫高度的侧前景。手拱在画右，男孩把红车从桌沿放回手拱左边，趴低看向洞口。维持从左向右的路线，右手掌下净高大于车高。黄车停在路线后方。爸爸画外音说「走下面，过山洞喽！」爸爸在画外学报站，孩子吸气笑。",
+        "18.0-22.0s（这儿有个山洞）：同侧切车轮特写，末帧切黑。画右留足第二座山洞的位置，车尾先过，右手再挪。男孩右手从后方轻推，红车向右滑出手拱。等车尾完全通过，爸爸才往右挪手，搭好下一座山洞。红车不掉头，手不穿车，换洞时右手始终在镜内。最后留半秒看清新山洞。男孩说「再来一遍！」男孩笑着喊。引擎声和笑声收在片内。"
+      ],
+      "shots": [
+        {
+          "id": "shot-19",
+          "act": "这儿有个山洞",
+          "shotType": "dialogue",
+          "speaker": "dad",
+          "narration": "宝贝，刚才爸爸不该吼你。对不起。",
+          "subtitleLines": [
+            "宝贝，刚才爸爸不该吼你。",
+            "对不起。"
+          ],
+          "emotionCue": "声音稳，认真道歉，末句单独说",
+          "sfxCue": "道歉缓慢，两句之间换气。",
+          "targetDurationSec": 5,
+          "audioPath": "./vo/shot-19.wav",
+          "editIn": "省略走近，切平视双人",
+          "picture": "平视，两张脸之间留一只手的空间，爸爸右手不要抬起。男孩在画左，爸爸已在右侧屈膝。他等孩子抬眼，道歉后才向上摊开左手。",
+          "continuity": "熊仍在孩子腿上，左臂抱着。红车停在地垫上。爸爸右手空，灰布留在桌上。",
+          "visualBeat": "参考图依次为开场画面、爸爸、男孩、旧布熊、客厅全景、阅读角、桌边道具、手搭山洞。人物只取造型，场景只取布局；道具以镜中状态为准。省略走近，切平视双人。平视，两张脸之间留一只手的空间，爸爸右手不要抬起。男孩在画左，爸爸已在右侧屈膝。他等孩子抬眼，道歉后才向上摊开左手。熊仍在孩子腿上，左臂抱着。红车停在地垫上。爸爸右手空，灰布留在桌上。爸爸说「宝贝，刚才爸爸不该吼你。对不起。」道歉缓慢，两句之间换气。",
+          "slotDurationSec": 5,
+          "inPackStartSec": 0,
+          "inPackEndSec": 5,
+          "frameIn": 1450,
+          "frameOutExclusive": 1575
+        },
+        {
+          "id": "shot-20",
+          "act": "这儿有个山洞",
+          "shotType": "silent",
+          "speaker": null,
+          "narration": null,
+          "subtitleLines": [],
+          "emotionCue": "不催孩子说没关系",
+          "sfxCue": "黄车轻碰掌心，不加对白。",
+          "targetDurationSec": 3,
+          "audioPath": null,
+          "editIn": "沿目光切掌心",
+          "picture": "男孩右手从左伸来，爸爸左手在右接车。男孩右手从蓝积木旁捡起黄车，放进爸爸摊开的左掌里。爸爸轻轻接住。",
+          "continuity": "男孩左手稳住熊。黄车交到爸爸左手，红车不动。",
+          "visualBeat": "沿目光切掌心。男孩右手从左伸来，爸爸左手在右接车。男孩右手从蓝积木旁捡起黄车，放进爸爸摊开的左掌里。爸爸轻轻接住。男孩左手稳住熊。黄车交到爸爸左手，红车不动。无对白。黄车轻碰掌心，不加对白。",
+          "slotDurationSec": 3,
+          "inPackStartSec": 5,
+          "inPackEndSec": 8,
+          "frameIn": 1575,
+          "frameOutExclusive": 1650
+        },
+        {
+          "id": "shot-21",
+          "act": "这儿有个山洞",
+          "shotType": "silent",
+          "speaker": null,
+          "narration": null,
+          "subtitleLines": [],
+          "emotionCue": "复现发火前一刻，停半秒",
+          "sfxCue": "轮声停，留半秒。",
+          "targetDurationSec": 3.4,
+          "audioPath": null,
+          "editIn": "短跳切到一起玩车",
+          "picture": "用桌腿和地垫重建方向，红车在前、黄车在后。片刻后贴地侧拍。父子在地垫上。男孩右手推红车上桌沿，爸爸左手的黄车停住。",
+          "continuity": "熊已坐回沙发左脚。杯和布在右后方，不碰车。爸爸在右，左手始终按着黄车。",
+          "visualBeat": "短跳切到一起玩车。用桌腿和地垫重建方向，红车在前、黄车在后。片刻后贴地侧拍。父子在地垫上。男孩右手推红车上桌沿，爸爸左手的黄车停住。熊已坐回沙发左脚。杯和布在右后方，不碰车。爸爸在右，左手始终按着黄车。无对白。轮声停，留半秒。",
+          "slotDurationSec": 3.4,
+          "inPackStartSec": 8,
+          "inPackEndSec": 11.4,
+          "frameIn": 1650,
+          "frameOutExclusive": 1735
+        },
+        {
+          "id": "shot-22",
+          "act": "这儿有个山洞",
+          "shotType": "dialogue",
+          "speaker": "dad",
+          "narration": "小司机，这儿不通。",
+          "subtitleLines": [
+            "小司机，这儿不通。"
+          ],
+          "emotionCue": "开头略绷，随后像在跟孩子说秘密",
+          "sfxCue": "吸气后换成游戏口吻。钢琴收掉。",
+          "targetDurationSec": 3.6,
+          "audioPath": "./vo/shot-22.wav",
+          "editIn": "动作切到爸爸右手",
+          "picture": "以右食指为焦点，连续拍完抬指、停顿、撑掌。爸爸右手食指又抬起，像08A。他停一下，松开手指，掌心朝下弓起，指尖撑到地垫上。",
+          "continuity": "右手在红车右前方。左手稳住黄车。红车仍在桌沿，没有第二次撞杯。",
+          "visualBeat": "动作切到爸爸右手。以右食指为焦点，连续拍完抬指、停顿、撑掌。爸爸右手食指又抬起，像08A。他停一下，松开手指，掌心朝下弓起，指尖撑到地垫上。右手在红车右前方。左手稳住黄车。红车仍在桌沿，没有第二次撞杯。爸爸说「小司机，这儿不通。」吸气后换成游戏口吻。钢琴收掉。",
+          "slotDurationSec": 3.6,
+          "inPackStartSec": 11.4,
+          "inPackEndSec": 15,
+          "frameIn": 1735,
+          "frameOutExclusive": 1825
+        },
+        {
+          "id": "shot-23",
+          "act": "这儿有个山洞",
+          "shotType": "dialogue",
+          "speaker": "dad",
+          "narration": "走下面，过山洞喽！",
+          "subtitleLines": [
+            "走下面，过山洞喽！"
+          ],
+          "emotionCue": "末尾拖一点，学报站",
+          "sfxCue": "爸爸在画外学报站，孩子吸气笑。",
+          "targetDurationSec": 3,
+          "audioPath": "./vo/shot-23.wav",
+          "editIn": "沿手拱切贴地机位",
+          "picture": "低机位侧拍，手拱两端都在画内，车顶与掌心留空。地垫高度的侧前景。手拱在画右，男孩把红车从桌沿放回手拱左边，趴低看向洞口。",
+          "continuity": "维持从左向右的路线，右手掌下净高大于车高。黄车停在路线后方。",
+          "visualBeat": "沿手拱切贴地机位。低机位侧拍，手拱两端都在画内，车顶与掌心留空。地垫高度的侧前景。手拱在画右，男孩把红车从桌沿放回手拱左边，趴低看向洞口。维持从左向右的路线，右手掌下净高大于车高。黄车停在路线后方。爸爸画外音说「走下面，过山洞喽！」爸爸在画外学报站，孩子吸气笑。",
+          "slotDurationSec": 3,
+          "inPackStartSec": 15,
+          "inPackEndSec": 18,
+          "frameIn": 1825,
+          "frameOutExclusive": 1900
+        },
+        {
+          "id": "shot-24",
+          "act": "这儿有个山洞",
+          "shotType": "dialogue",
+          "speaker": "boy",
+          "narration": "再来一遍！",
+          "subtitleLines": [
+            "再来一遍！"
+          ],
+          "emotionCue": "边笑边说",
+          "sfxCue": "男孩笑着喊。引擎声和笑声收在片内。",
+          "targetDurationSec": 4,
+          "audioPath": "./vo/shot-24.wav",
+          "editIn": "同侧切车轮特写，末帧切黑",
+          "picture": "画右留足第二座山洞的位置，车尾先过，右手再挪。男孩右手从后方轻推，红车向右滑出手拱。等车尾完全通过，爸爸才往右挪手，搭好下一座山洞。",
+          "continuity": "红车不掉头，手不穿车，换洞时右手始终在镜内。最后留半秒看清新山洞。",
+          "visualBeat": "同侧切车轮特写，末帧切黑。画右留足第二座山洞的位置，车尾先过，右手再挪。男孩右手从后方轻推，红车向右滑出手拱。等车尾完全通过，爸爸才往右挪手，搭好下一座山洞。红车不掉头，手不穿车，换洞时右手始终在镜内。最后留半秒看清新山洞。男孩说「再来一遍！」男孩笑着喊。引擎声和笑声收在片内。",
+          "slotDurationSec": 4,
+          "inPackStartSec": 18,
+          "inPackEndSec": 22,
+          "frameIn": 1900,
+          "frameOutExclusive": 2000
+        }
+      ],
+      "transitionToNext": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "endcard",
+      "source": "local",
+      "title": "片尾黑幕",
+      "useCharacters": [],
+      "useLocations": [],
+      "continuityFromPrevTail": false,
+      "clipPath": "./endcard-16x9.mp4",
+      "packDurationSec": 4,
+      "videoDurationSec": 4,
+      "keepOriginalAudio": false,
+      "transitionToNext": {
+        "type": "none"
+      },
+      "shots": [
+        {
+          "id": "shot-end",
+          "act": "片尾",
+          "shotType": "silent",
+          "speaker": null,
+          "narration": null,
+          "subtitleLines": [],
+          "audioPath": null,
+          "targetDurationSec": 4,
+          "slotDurationSec": 4,
+          "frameIn": 2000,
+          "frameOutExclusive": 2100,
+          "visualBeat": "硬切纯黑，静默。0.24秒第一行开始淡入「他忘了，车要在地上开。」。1.52秒第二行开始淡入「我忘了，他才四岁。」3.56秒两行一起淡出，3.88秒归黑。使用已排字的片尾画面，不加对白字幕。",
+          "sfxCue": "全静音"
+        }
+      ]
+    }
+  ]
+}

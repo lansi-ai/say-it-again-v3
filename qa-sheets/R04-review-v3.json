@@ -1,0 +1,15 @@
+{
+  "status": "approved",
+  "approved": true,
+  "approved_asset": "locations/home.png",
+  "approval_scope": "R04 第三版作为客厅空间基准。R05 及开门关键帧另行核对。",
+  "project": "29d61a09279c4fbbb8e1f05e0e094dff",
+  "candidate": "i-aAeX5ZCEJF",
+  "task": "20261213121103557403773",
+  "sources": [
+    "i-hgl3mc3PHg",
+    "i-LbZQOqBObW"
+  ],
+  "rule": "从屋内正对入户门，沙发左端是绘本筐和阅读空地，沙发右端搭针织毯。唯一的台灯在搭毯子的扶手与入户门之间，立在独立边几上，儿童画在灯罩右上方。闭门时锁和把手在门板左缘，执手朝右，合页在右。开门时门扇绕右侧合页转动，左边露出通道。鞋柜在门框右侧。",
+  "note": "待核对开门关键帧，D 图旧把手和旧钥匙碟不沿用。"
+}
