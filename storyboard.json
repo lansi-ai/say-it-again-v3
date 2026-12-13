@@ -56,7 +56,7 @@
       "id": "table",
       "name": "用餐区",
       "description": "从客厅向同一住宅进门左侧的餐区取景。无人。浅木餐桌，孩子位置在画左、爸爸位置在画右，孩子身旁有放布熊的椅子。瓷碗和小勺成组，背后虚化同款橄榄绿沙发。门如入画必须关上。",
-      "libtvNodeName": "again2-table",
+      "libtvNodeName": "R06-table-v3",
       "assetPath": "./locations/table.png"
     },
     {

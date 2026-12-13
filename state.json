@@ -3,7 +3,7 @@
   "project_uuid": "29d61a09279c4fbbb8e1f05e0e094dff",
   "project_name": "再说一遍 · 横屏制作",
   "date": "2026-12-13",
-  "next": "generate and review R06 (dining area)",
+  "next": "generate and review R08 (core props)",
   "last_completed_task": "20261213121803388583773",
   "pending_generations": [],
   "assets": [
@@ -55,10 +55,16 @@
       "node_id": "i-wgUrRV2ull",
       "file": "qa-sheets/D2-hug-v2.png",
       "status": "approved"
+    },
+    {
+      "id": "R06",
+      "node_name": "R06-table-v3",
+      "node_id": "i-rIZFXDcZ7y",
+      "file": "locations/table.png",
+      "status": "approved"
     }
   ],
   "not_started": [
-    "R06",
     "R07",
     "R08",
     "R09",
