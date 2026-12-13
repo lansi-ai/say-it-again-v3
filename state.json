@@ -3,7 +3,7 @@
   "project_uuid": "29d61a09279c4fbbb8e1f05e0e094dff",
   "project_name": "再说一遍 · 横屏制作",
   "date": "2026-12-13",
-  "next": "generate and review R08 (core props)",
+  "next": "generate and review R07 (reading corner)",
   "last_completed_task": "20261213121803388583773",
   "pending_generations": [],
   "assets": [
@@ -62,11 +62,17 @@
       "node_id": "i-rIZFXDcZ7y",
       "file": "locations/table.png",
       "status": "approved"
+    },
+    {
+      "id": "R08",
+      "node_name": "R08-props-v1",
+      "node_id": "i-jI8t5UHCED",
+      "file": "locations/props.png",
+      "status": "approved"
     }
   ],
   "not_started": [
     "R07",
-    "R08",
     "R09",
     "K01",
     "K02",
